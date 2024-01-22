@@ -16,30 +16,6 @@
 
 # Estudiantes
 
-* [Alcácer López, Jorge](https://github.com/jalcacer) 
-* [Montero González, Diego](https://github.com/dmonterog2018)  
-* [Garrido Juez, Marta](https://github.com/marta6099)   
-* [Gutierrez Garcia, Alvaro](https://github.com/agutig)   
-* [Amengual Mudarra, Noelia](https://github.com/namengualm)  
-* [Chozas González, Raquel](https://github.com/rchozas)  
-* [Romero Mendoza, Gerardo](https://github.com/Gerardo-Romero)   
-* [Jimenez Lozano, Adrián](https://github.com/adrianjl25)  
-* [Gómez Cantador, Raúl](https://github.com/raulgc10)   
-* [Acedo Panizo, Gonzalo](https://github.com/gonzaap)  
-* [Nica , Ionut Claudiu](https://github.com/claudio07madrid)  
-* [García Rodríguez, Paula](https://github.com/paaulaagarciiaa)  
-* [Izquierdo Riolobos, Lucía](https://github.com/luciaizq) 
-* [González Veiga, Nuria](https://github.com/gonzaleznuria12) 
-* [Cuichan Flores, Flavio Andrés](https://github.com/AndresCuichanFlores)  (No presentado al parcial 1)
-
-## Pendiente de recibir usuario github
-
-* BERGANCIANO AGUILERA, DANIEL  
-* DOMÍNGUEZ ERREJÓN, ÁLVARO  
-* LAIN HERRANZ, GUILLERMO  
-* PATÓN RODRÍGUEZ, DANIEL  
-* ROSADO RAYA, EMILIO  
-
 
 
 # Cursos anteriores
@@ -64,8 +40,4 @@
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
-
-
-
-
 
