@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L09/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L09/Portada/Portada.png)
 
 # Sesión Laboratorio 9: Práctica 3-1
 
@@ -26,7 +26,7 @@
 
 En esta práctica vamos a programar una **aplicación Web de Chat**, utilizando **websockets** a través de la biblioteca **Socket.io**
 
-![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L09/Images/Chat-01.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L09/Images/Chat-01.png)
 
 Este es el chat que realizó [Noelia Arroyo](https://github.com/narroyoc96/LTAW-Practicas/wiki/Pr%C3%A1ctica-3) en el curso 2021-2022
 
@@ -63,11 +63,11 @@ Para desarrollar esta práctica se proponen los siguientes ejercicios:
 
 ### Ejercicio 1
  
-  Haz los ejemplos del 1 al 6 de Websockets, que se mostrarón en la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S9:-Websockets). Súbelos al repo de la práctica P3, en la carpeta S9. con estos ejemplos te familiarizadas con los Websockets en general
+  Haz los ejemplos del 1 al 6 de Websockets, que se mostrarón en la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S9:-Websockets). Súbelos al repo de la práctica P3, en la carpeta S9. con estos ejemplos te familiarizadas con los Websockets en general
 
 ### Ejercicio 2
 
-  Haz los ejemplos del 7 al 9 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S9:-Websockets). Con ellos aprenderás a poner en marcha y utilizar la biblioteca Socket.io. Y además tendrás listo un pequeño Mini-chat. Súbelos a la carpeta P3/S9
+  Haz los ejemplos del 7 al 9 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S9:-Websockets). Con ellos aprenderás a poner en marcha y utilizar la biblioteca Socket.io. Y además tendrás listo un pequeño Mini-chat. Súbelos a la carpeta P3/S9
 
 ### Ejercicio 3
 
@@ -75,8 +75,8 @@ Para desarrollar esta práctica se proponen los siguientes ejercicios:
 
 ## Resumen de tareas a realizar
 
-- [ ] Ejercicios 1-6 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S9:-Websockets). Súbdelos a la carpeta P3/S9
-- [ ] Ejercicios 7-9 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S9:-Websockets). Súbdelos a la carpeta P3/S9
+- [ ] Ejercicios 1-6 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S9:-Websockets). Súbdelos a la carpeta P3/S9
+- [ ] Ejercicios 7-9 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S9:-Websockets). Súbdelos a la carpeta P3/S9
 - [ ] Piensa sobre tu práctica. Implementa lo que falta
 
 ## Conclusiones

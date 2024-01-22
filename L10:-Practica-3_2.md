@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L09/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L09/Portada/Portada.png)
 
 # Sesión Laboratorio 10: Práctica 3-2
 

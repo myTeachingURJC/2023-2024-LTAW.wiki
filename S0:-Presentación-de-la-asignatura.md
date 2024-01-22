@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S00/Portada/Portada.png)  
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S00/Portada/Portada.png)  
 
 # Sesión 0: Presentación
 
@@ -23,7 +23,7 @@
 
 En el curso pasado, en la asignatura de [CSAAI](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki) nos centramos en aprender las tecnologías WEB del lado del ciente: HTML, CSS y JS. Hicimos diferentes aplicaciones web, como calculadoras, juegos, procesamiento de vídeo e imágen, etc...
 
-![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S00/intro-01.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S00/intro-01.png)
 
 En esta asignatura vamos a ver también **tecnologías WEB**, pero **DEL LADO DEL SERVIDOR**. Es lo que denominamos el **BACK-END**. El objetivo es entender cómo funcionan los servidores y los mecanismos disponibles para que diferentes clientes puedan intercambiar información entre sí. Nos vamos a centrar fundamentalmente en [Nodejs](https://nodejs.org/en/)
 
