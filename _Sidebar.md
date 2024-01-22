@@ -3,16 +3,16 @@
 # TEORIA
 
 * [S0: Presentación](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura)  
-* [S1: Lenguajes de marcado. Markdown](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)  
-* [S2: Node.js](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S2:-Node.js)  
-* [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)   
-* [S4: XML](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S4:-XML)  
-* [S5: JSON](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S5:-JSON)   
-* [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S6:-Formularios-y-Cookies) (13-Marzo-2023)  
-* [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S7:-Peticiones-AJAX) (21-Marzo-2023)  
-* [S8: NPM. Paquetes node.js](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js) (28-Marzo-2023)  
-* [S9: Websockets](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S9:-Websockets) (11-Abril-2023)  
-* [S10: Electron](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S10:-Electron) (24-Abril-2023) 
+* S1: Lenguajes de marcado. Markdown  
+* S2: Node.js  
+* S3: Node.js. Módulos  
+* S4: XML  
+* S5: JSON  
+* S6: Formularios y Cookies  
+* S7: Peticiones AJAX  
+* S8: NPM. Paquetes node.js  
+* S9: Websockets  
+* S10: Electron  
 * S11: A-frame 
 
 ### Soluciones
@@ -48,6 +48,7 @@ Prácticas y sesiones de laboratorio
 
 # Cursos anteriores
 
+* [Curso 2022-2023](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)  
 * [Curso 2021-2022](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)  
 * [Curso 2020-2021](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)  
 * [Curso 2019-2020](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki)  
