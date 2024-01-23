@@ -66,24 +66,42 @@ En las sesiones de prácticas se proponen varios retos. Se proporcionan ejemplos
 
 Las sesiones de Laboratorio comienzan por la letra **L**. Esto es lo que haremos:
 
-* **Práctica 0**: Herramientas. Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre  
+* **Práctica 0** (1 pto): Herramientas. Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre  
   * **L1**: Github y VSCode
-  * **L2**: Wiki y markdown  
-* **Prácitca 1**: Tienda básica con Nodejs. Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
+  * **L2**: Wiki y markdown
+  * Criterio de evaluación:
+    * Wiki hecha (0.5)
+    * Commits totales (0.5): Al menos 30 commits distribuidos en 10 días diferentes  
+* **Prácitca 1** (2 ptos): Tienda básica con Nodejs. Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
   * **L3**: Puesta en marcha
   * **L4**: Módulos
-* **Práctica 2**: Tienda mejorada. Añadiremos mejoras a nuestra tienda, para entender los mecanismos subyacentes
+  * Criterio de evaluación:
+    * Wiki 0.5
+    * Funcionalidad (1)
+    * Mejoras: 0.5
+* **Práctica 2** (3 ptos): Tienda mejorada. Añadiremos mejoras a nuestra tienda, para entender los mecanismos subyacentes
   * **L5**: Datos de la tienda y JSON
   * **L6**: Login, carrito, pedidos
   * **L7**: Búsquedas
   * **L8**: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
-* **Práctica 3**: Chat con WebSockets. Aprenderemos los mecanismos necesarios para comunicar aplicaciones web. Lo aplicaremos a la creación de un Chat de múltiples personas
+  * Criterio de evaluación:
+    * Wiki: 0.5
+    * Funcionalidad: 2
+    * Mejoras: 0.5
+* **Práctica 3** (2 ptos): Chat con WebSockets. Aprenderemos los mecanismos necesarios para comunicar aplicaciones web. Lo aplicaremos a la creación de un Chat de múltiples personas
   * **L9**: Chat
   * **L10**: Chat
-* **Práctica 4**: Electron. Convertiremos nuestro Chat, que funciona desde los navegadores, en una **Aplicación Nativa** que se puede ejecutar en cualquier sistema operativo (Linux, Mac, Windows)
+    * Wiki: 0.5
+    * Funcionalidad: 1
+    * Mejoras: 0.5
+* **Práctica 4**: (2 ptos): Electron. Convertiremos nuestro Chat, que funciona desde los navegadores, en una **Aplicación Nativa** que se puede ejecutar en cualquier sistema operativo (Linux, Mac, Windows)
   * **L11**: Home chat
   * **L12**: Laboratorio puro. NO hay contenido nuevo 
   * **L13**: Laboratorio/Tutorias. No hay contenido nuevo
+  * Criterio de evaluación:
+    * Wiki: 0.5
+    * Funcionalidad: 1
+    * Mejoras: 0.5
 
 ## Evaluación
 
