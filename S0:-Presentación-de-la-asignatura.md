@@ -112,6 +112,13 @@ Las dos partes de la asignatura, Teoría y práctica se evalúan de manera indep
 
 **Es MUY IMPORTANTE** que todas las semanas trabajes un poco (habrá tiempo en clase) y que dejes constancia de tu trabajo haciendo commits en el repositorio
 
+La **nota final** se calcula con la siguiente fórmula:
+```
+NOTA FINAL = 0.5 * TEORIA + 0.5 * PRACTICA
+```
+
+**NO HAY NOTA MÍNIMA**
+
 ## Actividades a realizar en esta sesión
 
 - [ ] Envíame tu usuario de github (A través de la actividad de Aula Virtual)
