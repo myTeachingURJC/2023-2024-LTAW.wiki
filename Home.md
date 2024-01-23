@@ -55,7 +55,7 @@
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/Portada/CC_BY-SA_icon.svg.png)
 
 # Enlaces
 
