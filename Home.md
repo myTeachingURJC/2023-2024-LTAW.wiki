@@ -36,6 +36,8 @@
 * VILLARROEL VILLCA, DIEGO MARIO
 * VILORIA YZQUIER, CAMILA VALENTINA
 
+* Total estudiantes: 19
+
 # Cursos anteriores
 
 * [Asignatura del curso 2022-2023](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)  
