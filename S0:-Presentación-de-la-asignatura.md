@@ -132,7 +132,7 @@ NOTA FINAL = 0.5 * TEORIA + 0.5 * PRACTICA
 
 # Licencia
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/Portada/CC_BY-SA_icon.png)
+[![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/Portada/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 # Créditos
 
