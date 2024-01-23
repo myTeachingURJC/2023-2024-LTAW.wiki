@@ -36,7 +36,7 @@
 * VILLARROEL VILLCA, DIEGO MARIO
 * VILORIA YZQUIER, CAMILA VALENTINA
 
-* Total estudiantes: 19
+**Total estudiantes**: 19
 
 # Cursos anteriores
 
