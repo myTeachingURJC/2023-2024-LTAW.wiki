@@ -55,7 +55,7 @@
 
 # Licencia
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/Portada/CC_BY-SA_icon.svg.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/Portada/CC_BY-SA_icon.png)
 
 # Enlaces
 
