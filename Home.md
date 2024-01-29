@@ -16,27 +16,31 @@
 
 # Estudiantes
 
-* ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO
-* ARIAS ROJAS, JUAN JOSÉ
-* BELLÓN ELIPE, SAMUEL
-* BURGOA ACHÁ, JOHANN RAÚL
-* CAMPOS TORRE, MARÍA CECILIA
-* CAMUENDO CARLOSAMA, PABLO ESTEBAN
-* CLARKE ÁLVAREZ, PABLO
-* CRUCETA PALOMINO, CARLOS
-* GRANDE GARCÍA, ALEJANDRO
-* HERNÁNDEZ NIELLA, LAURA
-* LUMBRERAS ROMERO, ALVARO
-* MACHADO SÁNCHEZ, LAURA DEL PILAR
-* MARTÍN GRANJA, DIEGO
-* MARTÍNEZ ALONSO, FÉLIX
-* SIDI MOHAMED SALECK, MUHAMAD
-* SOLORZANO CARCELÉN, SANDRA NICOLE
-* VELLES SÁNCHEZ, JAVIER
-* VILLARROEL VILLCA, DIEGO MARIO
-* VILORIA YZQUIER, CAMILA VALENTINA
+* [ALAMA LOJA, ZAIRA GUADALUPE](https://github.com/zgalama)  
+* [MACHADO SÁNCHEZ, LAURA DEL PILAR](https://github.com/lpmachado2020)  
+* [CAMUENDO CARLOSAMA, PABLO ESTEBAN](https://github.com/R4CC00N)  
+* [VILLARROEL VILLCA, DIEGO MARIO](https://github.com/dmvillarroel2020)  
+* [CRUCETA PALOMINO, CARLOS](https://github.com/CarlosCruceta)  
+* [HERNÁNDEZ NIELLA, LAURA](https://github.com/lauriushn)  
+* [SIDI MOHAMED SALECK, MUHAMAD](https://github.com/msidi2019)  
+* [VELLES SÁNCHEZ, JAVIER](https://github.com/jvelles)  
+* [MARTÍNEZ ALONSO, FÉLIX](https://github.com/felixmaral)  
+* [LUMBRERAS ROMERO, ALVARO](https://github.com/alvaro-lum)  
+* [BELLÓN ELIPE, SAMUEL](https://github.com/samuelb01)  
+* [SOLORZANO CARCELÉN, SANDRA NICOLE](https://github.com/koppan21)  
+* [CAMPOS TORRE, MARÍA CECILIA](https://github.com/maria-cecilia-c)  
+* [ARIAS ROJAS, JUAN JOSÉ](https://github.com/JuJoarias)  
+* [VILORIA YZQUIER, CAMILA VALENTINA](https://github.com/camivvy)  
 
-**Total estudiantes**: 19
+## PENDIENTES
+* ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO
+* BURGOA ACHÁ, JOHANN RAÚL
+* CLARKE ÁLVAREZ, PABLO
+* GRANDE GARCÍA, ALEJANDRO
+* MARTÍN GRANJA, DIEGO
+
+
+**Total estudiantes**: 20
 
 # Cursos anteriores
 
