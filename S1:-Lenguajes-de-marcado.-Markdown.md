@@ -459,6 +459,10 @@ Al **renderizarlo** queda así:
 
 ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-13.png)
 
+### Fórmulas matemáticas
+
+TODO
+
 ## Practicando Markdown con VSCode
 
 En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
