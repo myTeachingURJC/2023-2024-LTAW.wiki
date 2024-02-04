@@ -3,7 +3,6 @@
 # Sesión 1: Lenguajes de marcado. Markdown
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 31-Enero-2023 
 * **Objetivos de la sesión**:
   * Entender porqué hay lenguajes de marcado
   * SGML y definición de lenguajes de marcado
