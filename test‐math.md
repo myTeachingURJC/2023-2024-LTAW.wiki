@@ -1,11 +1,6 @@
 # Pruebas de matemáticas
 
-T = {𝜑, 𝜓, 𝜒, ¬, →, (, )}
 
-$T = \{1,2\}$  
+$`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$   
 
-
-
- \phi, \psi}$
-
-$\phi$ 
+$F = G \left( \frac{m_1 m_2}{r^2} \right)$
