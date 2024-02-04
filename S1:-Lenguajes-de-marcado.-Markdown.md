@@ -503,8 +503,15 @@ Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
 
 ## Líneas futuras
 
+
+
 TODO
+* MyST: Herramientas de la comunidad para documentación técnica: Extensión de Markdown para textos científicos y técnicos  
+https://mystmd.org/  
+https://mystmd.org/guide  
 https://mystmd.org/sandbox  
+
+Where $n \in \mathbb{N}$ with $n \leq 6$
 
 ## Ejercicios
 
