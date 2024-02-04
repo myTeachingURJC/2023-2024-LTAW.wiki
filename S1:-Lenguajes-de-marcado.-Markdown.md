@@ -500,6 +500,11 @@ Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
 
 ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-09.gif)
 
+## Líneas futuras
+
+TODO
+
+
 ## Ejercicios
 
 Ejercicios para asimilar las ideas y practicar
