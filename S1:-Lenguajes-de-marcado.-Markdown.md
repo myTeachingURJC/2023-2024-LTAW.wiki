@@ -462,6 +462,8 @@ Al **renderizarlo** queda así:
 
 ### Fórmulas matemáticas
 
+Las fórmulas matemáticas NO son parte del Markdown estándar, pero poco a poco se están incluyendo en la mayoría de aplicaciones que soportan markdown. Por ejemplo en Github ya se soportan las fórmulas en los ficheros .md así como en las wikis (que veremos en la sesión L2)
+
 TODO
 
 ## Practicando Markdown con VSCode
