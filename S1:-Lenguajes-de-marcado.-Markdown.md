@@ -511,7 +511,7 @@ Así es como se vería: $F = G \left( \frac{m_1 m_2}{r^2} \right)$
 
 Este es un ejemplo de un típico enunciado matemático:
 
-...Donde $n \in \mathbb{N} con $n \leq 6$
+...Donde $n \in \mathbb{N}$ con $n \leq 6$
 
 Que se genera con esta sintáxis:
 
