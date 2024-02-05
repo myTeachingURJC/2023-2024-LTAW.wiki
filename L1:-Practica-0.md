@@ -485,6 +485,29 @@ Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro f
 
 ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-54.png)
 
+## Solucionando problemas de acceso al repositorio
+
+Durante el curso 2023-2024 algunos estudiantes están teniendo problemas para acceder a sus repositorios desde VSCODE: no consiguen autenticarse
+
+Probablemente sus tokens personales de acceso han caducado y necesiten generar unas nuevas
+
+* [Instrucciones en github para la creación de un token personal de acceso](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic)  
+
+* [Video en youtube](https://www.youtube.com/watch?v=IJf_Tryhzic)  
+
+* Obtén el identificador de tu repositorio. Será similar a este, pero con tu usuario de github en vez de Obijuan
+
+```
+https://github.com/Obijuan/LTAW-Practicas.git
+```
+
+* Ejecuta este comando, poniendo tu usuario en <username> y tu token de acceso personal en <TOKEN>
+
+```
+git remote set-url origin https://<TOKEN>@github.com/<username>/LTAW-Practicas.git
+```
+
+
 ## Actividades NO guiadas
 
 Para manejar **VSCode** y **Github** con solturas necesitas "horas de vuelo". La única forma de interiorizar el **flujo de trabajo** y aprender a usar las herramientas es **practicando**. No hay otro secreto. Cuanto más practiques mejor. Además de los ejercicios de esta asignatura, te recomiendo que te crees **tus propios repositorios** para practicar. Haz tus propios proyectos y súbelos a github. Practica con ellos usando VSCode
