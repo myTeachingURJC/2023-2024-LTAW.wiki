@@ -462,9 +462,31 @@ Al **renderizarlo** queda así:
 
 ### Fórmulas matemáticas
 
-Las fórmulas matemáticas NO son parte del Markdown estándar, pero poco a poco se están incluyendo en la mayoría de aplicaciones que soportan markdown. Por ejemplo en Github ya se soportan las fórmulas en los ficheros .md así como en las wikis (que veremos en la sesión L2)
+Las fórmulas matemáticas **NO** son parte del Markdown estándar, pero poco a poco se están incluyendo en la mayoría de aplicaciones que soportan markdown. Por ejemplo en Github ya se soportan las fórmulas en los **ficheros .md** así como en las **wikis** (que veremos en la sesión L2)
+
+Las fórmulas se encuentra delimitadas por el carácter `$`
+
+```markdown
+Teorema de pitágoras: $h^2 = x^2 + y^2$
+```
+
+Quedaría renderizada así:
+
+Teorema de pitágoras: $h^2 = x^2 + y^2$
+
 
 TODO
+$`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$   
+
+$F = G \left( \frac{m_1 m_2}{r^2} \right)$  
+
+$E=mc^2$
+
+Where $n \in \mathbb{N}$ with $n \leq 6$
+
+TODO
+
+https://manualdelatex.com/simbolos
 
 ## Practicando Markdown con VSCode
 
@@ -517,8 +539,6 @@ TODO
 https://mystmd.org/  
 https://mystmd.org/guide  
 https://mystmd.org/sandbox  
-
-Where $n \in \mathbb{N}$ with $n \leq 6$
 
 ## Ejercicios
 
