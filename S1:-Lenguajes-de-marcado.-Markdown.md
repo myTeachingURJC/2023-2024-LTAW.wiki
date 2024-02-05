@@ -519,6 +519,8 @@ Que se genera con esta sintáxis:
 ...Donde $n \in \mathbb{N}$ con $n \leq 6$
 ```
 
+**NOTA**: Como se trata de una extensión NO estandarizada, funciona bien sólo en las aplicaciones que lo soportan. Por ejemplo en gitbub. Sin embargo, la extensión **Markdown PDF** que veremos en el siguiente apartado, no es capaz de renderizar correctamente las ecuaciones, todavía
+
 ## Practicando Markdown con VSCode
 
 En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
