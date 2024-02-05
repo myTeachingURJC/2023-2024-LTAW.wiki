@@ -563,13 +563,7 @@ Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
 
 ## Líneas futuras
 
-
-
-TODO
-* MyST: Herramientas de la comunidad para documentación técnica: Extensión de Markdown para textos científicos y técnicos  
-https://mystmd.org/  
-https://mystmd.org/guide  
-https://mystmd.org/sandbox  
+El Markdown cada vez se está popularizando mucho, y cada vez se está usando más. Un ejemplo es el proyecto [MyST](https://mystmd.org/) cuyo objetivo es la creación de herramientas de la comunidad para documentación técnica. Es una **extensión** de Markdown para textos científicos y técnicos (Por ejemplo ¡¡vuestro trabajo fin de grado!!! ) 
 
 ## Ejercicios
 
