@@ -492,9 +492,23 @@ $`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$
 
 Queda renderizado como: $`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$
 
+Los **subíndices** se pueden porner a cualquier símbolo o letra utilizando el símbolo `_`
+
+```markdown
+Tenemos las variables $a_1$ y $a_2$
+```
+Se muestra de la siguiente manera:
+
+Tenemos las variables $a_1$ y $a_2$
+
+Esta es la fórmula de la gravedad de Newton, que tiene una fracción
+
+```markdown
+```
+
 TODO
 
-$F = G \left( \frac{m_1 m_2}{r^2} \right)$  
+
 
 $E=mc^2$
 
