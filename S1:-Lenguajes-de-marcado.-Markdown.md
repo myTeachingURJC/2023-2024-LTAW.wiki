@@ -504,19 +504,20 @@ Tenemos las variables $a_1$ y $a_2$
 Esta es la fórmula de la gravedad de Newton, que tiene una fracción
 
 ```markdown
+$F = G \left( \frac{m_1 m_2}{r^2} \right)$  
 ```
 
-TODO
+Así es como se vería: $F = G \left( \frac{m_1 m_2}{r^2} \right)$
 
+Este es un ejemplo de un típico enunciado matemático:
 
+...Donde $n \in \mathbb{N} con $n \leq 6$
 
-$E=mc^2$
+Que se genera con esta sintáxis:
 
-Where $n \in \mathbb{N}$ with $n \leq 6$
-
-TODO
-
-
+```markdown
+...Donde $n \in \mathbb{N}$ con $n \leq 6$
+```
 
 ## Practicando Markdown con VSCode
 
