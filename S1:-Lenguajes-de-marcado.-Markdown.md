@@ -474,9 +474,25 @@ Quedaría renderizada así:
 
 Teorema de pitágoras: $h^2 = x^2 + y^2$
 
+Para las letras griegas y resto de símbolos matemáticos se usan la notación de **Latex**. En este enlace hay un [resumen de los comandos Latex](https://manualdelatex.com/simbolos)  
+
+Así definimos algunas letras griegas:
+
+```markdown
+$\alpha=\beta + \gamma$
+```
+
+Que se renderizarían así:  $\alpha=\beta + \gamma$
+
+Este es un ejemplo de definición de un conjunto. Las llaves {} son caracteres especiales por lo que para que se rendericen bien hay que meter la fórmula usando el `$` seguido del tick:
+
+```markdown
+$`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$   
+```
+
+Queda renderizado como: $`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$
 
 TODO
-$`T = \{\phi, \psi, \chi, \neg, \rightarrow, \left(, \right) \}`$   
 
 $F = G \left( \frac{m_1 m_2}{r^2} \right)$  
 
@@ -486,7 +502,7 @@ Where $n \in \mathbb{N}$ with $n \leq 6$
 
 TODO
 
-https://manualdelatex.com/simbolos
+
 
 ## Practicando Markdown con VSCode
 
