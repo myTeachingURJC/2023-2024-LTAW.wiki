@@ -36,8 +36,8 @@
 * [BURGOA ACHÁ, JOHANN RAÚL](https://github.com/jrburgoa)  
 
 ## PENDIENTES
-* ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO
-* MARTÍN GRANJA, DIEGO
+* ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO (Erasmus)  
+* MARTÍN GRANJA, DIEGO (Erasmus)  
 
 
 **Total estudiantes**: 20
