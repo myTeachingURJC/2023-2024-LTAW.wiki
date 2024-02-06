@@ -31,11 +31,11 @@
 * [CAMPOS TORRE, MARÍA CECILIA](https://github.com/maria-cecilia-c)  
 * [ARIAS ROJAS, JUAN JOSÉ](https://github.com/JuJoarias)  
 * [VILORIA YZQUIER, CAMILA VALENTINA](https://github.com/camivvy)  
+* [CLARKE ÁLVAREZ, PABLO](https://github.com/pclarke17)  
 
 ## PENDIENTES
 * ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO
 * BURGOA ACHÁ, JOHANN RAÚL
-* CLARKE ÁLVAREZ, PABLO
 * GRANDE GARCÍA, ALEJANDRO
 * MARTÍN GRANJA, DIEGO
 
