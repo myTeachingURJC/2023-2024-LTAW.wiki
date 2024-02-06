@@ -3,7 +3,6 @@
 # Sesión Laboratorio 2: Práctica 0-2
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 6 de Febrero de 2023
 * **Objetivos de la sesión**: 
   * Puesta en marcha de la wiki del repo de prácticas
   * Practicar con Markdown
