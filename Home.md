@@ -32,11 +32,11 @@
 * [ARIAS ROJAS, JUAN JOSÉ](https://github.com/JuJoarias)  
 * [VILORIA YZQUIER, CAMILA VALENTINA](https://github.com/camivvy)  
 * [CLARKE ÁLVAREZ, PABLO](https://github.com/pclarke17)  
+* [GRANDE GARCÍA, ALEJANDRO](https://github.com/AleGran)  
 
 ## PENDIENTES
 * ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO
 * BURGOA ACHÁ, JOHANN RAÚL
-* GRANDE GARCÍA, ALEJANDRO
 * MARTÍN GRANJA, DIEGO
 
 
