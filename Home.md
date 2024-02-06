@@ -33,10 +33,10 @@
 * [VILORIA YZQUIER, CAMILA VALENTINA](https://github.com/camivvy)  
 * [CLARKE ÁLVAREZ, PABLO](https://github.com/pclarke17)  
 * [GRANDE GARCÍA, ALEJANDRO](https://github.com/AleGran)  
+* [BURGOA ACHÁ, JOHANN RAÚL](https://github.com/jrburgoa)  
 
 ## PENDIENTES
 * ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO
-* BURGOA ACHÁ, JOHANN RAÚL
 * MARTÍN GRANJA, DIEGO
 
 
