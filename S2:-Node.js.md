@@ -3,7 +3,6 @@
 # Sesión 2: Node.js
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 7-Febrero-2023 
 * **Objetivos de la sesión**:
   * Entender el funcionamiento de un servidor web
   * Repaso del protocolo HTTP
