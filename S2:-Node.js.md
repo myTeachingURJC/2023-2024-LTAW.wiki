@@ -637,7 +637,7 @@ server.listen(8080);
 
 ## Servidores web hola mundo
 
-Ya tenemos **todas las herramientas** para construir **nuestros primeros servidores**, empezando por el más básico. Comenzaremos por uno que simplemente **escucha peticiones** y lo **notifica en la consola**, pero todavía no responde al cliente. Este servidor lo iremos **mejorando** progresivamente en las siguiente versiones
+Ya tenemos **todas las herramientas** para construir **nuestros primeros servidores**, empezando por el más básico. Comenzaremos por uno que simplemente **escucha peticiones** y lo **notifica en la consola**, pero todavía no responde al cliente. Este servidor lo iremos **mejorando** progresivamente en las siguientes versiones
 
 ### Servidor 1: Detección de peticiones
 
