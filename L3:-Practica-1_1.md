@@ -32,7 +32,7 @@
 
 En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) y la del **navegador** (front-end). El objetivo de esta práctica será hacer la **aplicación web** de una **tienda básica**, que integre estas dos partes. Aunque nos centraremos en **aprender node.js** e implementar el **servidor web**, también tendrás que desarrollar la parte del *front-end*, que ya conoces de la asignatura de CSAAI
 
-![](https://github.com/agutig/LTAW-Practicas/raw/main/P1/wiki/f2.png)
+![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/L03/intro-01.png)
 
 Esta es una captura de la **tienda** realizada por [Álvaro Gutierrez](https://github.com/agutig) en el curso 2022-2023
 
