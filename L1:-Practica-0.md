@@ -43,6 +43,12 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## EVALUACION
+* Valor de la práctica 0: 1 pto
+  * Wiki hecha según especificaciones: 0.5 ptos
+  * Commits totales a lo largo del curso: 0.5 ptos
+    (Al menos debe haber 30 commits distribuidos en 10 días diferentes)   
+
 ## Herramientas
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
