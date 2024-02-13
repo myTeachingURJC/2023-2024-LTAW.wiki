@@ -28,7 +28,7 @@ Prácticas y sesiones de laboratorio
 * [L2: Wiki y markdown](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L2:-Practica-0_2)  
 
 ### Práctica 1: Node.js: Tienda Básica
-* * [L3: Puesta en marcha](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L3:-Practica-1_1)  
+* [L3: Puesta en marcha](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L3:-Practica-1_1)  
 * L4: Módulos  
 
 ### Práctica 2: Interacción cliente-servidor. Tienda mejorada
