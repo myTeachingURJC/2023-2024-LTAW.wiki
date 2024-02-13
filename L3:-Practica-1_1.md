@@ -3,7 +3,6 @@
 # Sesión Laboratorio 3: Práctica 1-1
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 13 de Febrero de 2023
 * **Objetivos de la sesión**: 
   * Especificaciones de la práctica 1
   * Puesta en marcha de node.js
