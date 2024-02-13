@@ -45,7 +45,7 @@
 * [Enlaces](#enlaces)
 
 ## EVALUACION
-* Valor de la práctica 0: 1 pto
+* **Valor de esta práctica**: 1 pto
   * Wiki hecha según especificaciones: 0.5 ptos
   * Commits totales a lo largo del curso: 0.5 ptos
     (Al menos debe haber 30 commits distribuidos en 10 días diferentes)   
