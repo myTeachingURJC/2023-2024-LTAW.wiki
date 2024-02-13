@@ -66,7 +66,7 @@ Una mejora que se propone es la siguiente:
 
 ## Puesta en marcha de Nodejs
 
-**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **18.14.0**
+**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **20.11.0** (Aunque en el laboratorio de momento está instalada la 18.14.0)  
 
 Desde **Ubuntu 22.04** lo puedes instalar con los siguientes comandos:
 
@@ -79,7 +79,7 @@ sudo apt install curl
 * Instala *Nodejs*:
 
 ```
-curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
