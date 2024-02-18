@@ -164,7 +164,7 @@ const myURL = new URL('https://sub.example.com:8080/p/a/t/h?query1=string1&query
 //-- Imprimir el objeto URL para ver todas sus partes
 console.log(myURL); 
 ```
-En ete ejemplo se está **construyendo una URL** con muchos campos. Un vez creado el objeto myURL se imprime en la consola y esto es lo que aparece:
+En este ejemplo se está **construyendo una URL** con muchos campos. Un vez creado el objeto myURL se imprime en la consola y esto es lo que aparece:
 
 ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-05.png)
 
