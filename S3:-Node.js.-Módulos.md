@@ -549,7 +549,7 @@ Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [htt
 
 #### Ejemplo 4: Generando mensaje de respuesta
 
-En este ejemplo se muestra un **Happy server** en el que se +*genera el mensaje de respuesta** llamando a los métodos del objeto
+En este ejemplo se muestra un **Happy server** en el que se **genera el mensaje de respuesta** llamando a los métodos del objeto
 
 ```node
 const http = require('http');
