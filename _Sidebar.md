@@ -6,7 +6,7 @@
 * [S1: Lenguajes de marcado. Markdown](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)  
 * [S2: Node.js](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S2:-Node.js)  
 * [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)   
-* S4: XML  
+* [S4: XML](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S4:-XML)  
 * S5: JSON  
 * S6: Formularios y Cookies  
 * S7: Peticiones AJAX  
