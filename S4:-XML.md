@@ -3,7 +3,6 @@
 # Sesión 4: XML
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 21-Febrero-2023 
 * **Objetivos de la sesión**:
   * Aprender sobre XML
   * Saber entender y usar archivos XML a nivel práctico
