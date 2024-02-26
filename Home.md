@@ -34,10 +34,11 @@
 * [CLARKE ÁLVAREZ, PABLO](https://github.com/pclarke17)  
 * [GRANDE GARCÍA, ALEJANDRO](https://github.com/AleGran)  
 * [BURGOA ACHÁ, JOHANN RAÚL](https://github.com/jrburgoa)  
-* [MARTÍN GRANJA, DIEGO](https://github.com/dmvillarroel2020) (Erasmus)  
 
 ## PENDIENTES
 * ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO (Erasmus)  
+* [MARTÍN GRANJA, DIEGO]() (Erasmus)  
+
 
 **Total estudiantes**: 20
 
