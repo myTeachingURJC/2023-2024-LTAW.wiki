@@ -2,7 +2,6 @@
 
 # Sesión 5: JSON
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 27-Febrero-2023 
 * **Objetivos de la sesión**:
   * Aprender el formato JSON
   * Saber cómo se intercambian datos entre cliente y servidor
