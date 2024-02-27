@@ -205,12 +205,12 @@ true
 ```json
 false
 ```
-* **Cadenas**: Cualquier valor  situado entre comillas. Se usa el carácter '\' como secuencia de escape para dotar de significado especial a los siguientes caracteres:
+* **Cadenas**: Cualquier valor  situado entre comillas. Se usa el carácter `\ como secuencia de escape para dotar de significado especial a los siguientes caracteres:
   * `\\`: Carácter '\'
   * `\/`: Carácter '/'
   * `\b`: Retroceso (Backspace)
   * `\n`: Salto de linea (LF)
-  * '\r`: Salto de carro (CR)
+  * `\r`: Salto de carro (CR)
   * `\t`: Tabulador (TAB)
   * `\uxxxx`: Numero hexadecimal. Donde x son dígitos hexadecimales: `\u01ab`
 
