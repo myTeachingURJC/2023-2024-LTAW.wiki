@@ -32,7 +32,7 @@ Prácticas y sesiones de laboratorio
 * [L4: Módulos](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L4:-Practica-1_2)    
 
 ### Práctica 2: Interacción cliente-servidor. Tienda mejorada
-* L5: Datos de la tienda y JSON
+* [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L5:-Practica-2_1)  
 * L6: Login, carrito, pedidos
 * L7: Búsquedas
 * L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica 
