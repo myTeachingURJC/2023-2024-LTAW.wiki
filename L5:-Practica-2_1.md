@@ -99,6 +99,17 @@ Estas son algunas propuestas de mejoras:
 
 * **Control de stock**: Por simplicidad en la práctica básica no se lleva control de stock: Se pueden añadir al carrito todos los productos que se quieran (el stock permanecerá a un valor siempre fijo). Como mejora puedes implementar su control: al añadir al carrito que se decremente y se almacene en la base de datos. Si el stock de un producto es 0, NO debe aparecer la opción de añadir al carrito
 
+### EVALUACION
+* **Puntuación total**: 3 ptos
+  * **Documentacion (wiki)**: 0.5 ptos
+  * **Funcionalidad**: 2 pto
+    * Base de datos y páginas dinámicas: 0.4 ptos
+    * Login: 0.4 ptos
+    * Carrito compra: 0.4 ptos
+    * Búsqueda: 0.4 ptos
+    * Finalizar la compra: 0.4 ptos
+  * **Mejoras**: 0.5 ptos
+
 ## Actividades NO guiadas
 
 Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para realizarla deberás practicar y asimilar los conceptos dados en las clases de teoría. Como punto de partida puedes comenzar practicando con el formato JSON. Te propongo los siguientes ejercicios
