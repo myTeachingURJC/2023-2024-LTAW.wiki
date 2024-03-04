@@ -37,7 +37,7 @@
 
 ## PENDIENTES
 * ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO (Erasmus)  
-* [MARTÍN GRANJA, DIEGO]() (Erasmus)  
+* MARTÍN GRANJA, DIEGO (Erasmus)  
 
 
 **Total estudiantes**: 20
