@@ -36,9 +36,9 @@
 
 En la **práctica 1** hemos aprendido a hacer un **servidor web básico** con node.js, y hemos creado una **tienda con páginas estáticas** para comprobar que funciona correctamente
 
-En la **práctica 2** vamos a añadir **mecanismos** que permitan una **interacción entre el cliente** y **el servidor**. Las páginas que nos devuelva el servidor serás dinámicas, y contendrán información generada al vuelo
+En la **práctica 2** vamos a añadir **mecanismos** que permitan una **interacción entre el cliente** y **el servidor**. Las páginas que nos devuelva el servidor serás **dinámicas**, y contendrán información generada al vuelo
 
-Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de la compra**, **búsqueda con autocompletado** y el **procesamiento de la compra**. Todo ello programado usando node.js
+Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de la compra**, **búsqueda con autocompletado** y el **procesamiento de la compra**. Todo ello programado usando **node.js**
 
 ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L05/intro-01.png)
 
