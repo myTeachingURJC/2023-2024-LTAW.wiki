@@ -2,7 +2,6 @@
 
 # Sesión 6: Formularios y Cookies
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: 
 * **Objetivos de la sesión**:
   * Aprender el funcionamiento de los formularios web
   * Entender las Cookies y su implementación
