@@ -9,7 +9,7 @@
 * [S4: XML](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S4:-XML)  
 * [S5: JSON](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S5:-JSON)   
 * [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S6:-Formularios-y-Cookies)  
-* S7: Peticiones AJAX  
+* [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S7:-Peticiones-AJAX)   
 * S8: NPM. Paquetes node.js  
 * S9: Websockets  
 * S10: Electron  
