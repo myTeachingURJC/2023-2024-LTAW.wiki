@@ -3,7 +3,6 @@
 # Sesión Laboratorio 7: Práctica 2-3
 
 * **Tiempo**: 2h
-* **Fecha**: 
 * **Objetivos de la sesión**: 
   * Practicar con peticiones AJAX
   * Implementar la caja de búsqueda en tu tienda
