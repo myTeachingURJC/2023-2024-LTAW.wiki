@@ -38,7 +38,7 @@ Prácticas y sesiones de laboratorio
 * L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica 
 
 ### Práctica 3: Websockets: Chat
-* L9: Chat
+* [L9: Chat](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L9:-Practica-3_1)  
 * L10: Chat
 
 ### Practica 4: Electron: Home Chat
