@@ -63,6 +63,8 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 * **Puntuación total**: 2 ptos
   * **Documentacion (wiki)**: 0.5 ptos
   * **Funcionalidad**: 1 pto
+    * **Conexión al chat y comunicación entre usuarios**: 0.5 ptos
+    * **Comandos especiales**: 0.5 ptos
   * **Mejoras**: 0.5 ptos
 
 ## Actividades NO guiadas
