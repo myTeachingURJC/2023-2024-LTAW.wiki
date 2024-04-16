@@ -57,6 +57,12 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 * Mostrar los usuarios que están conectados
 * Mensajes directos entre usuarios
 
+### EVALUACION
+* **Puntuación total**: 2 ptos
+  * **Documentacion (wiki)**: 0.5 ptos
+  * **Funcionalidad**: 1 pto
+  * **Mejoras**: 0.5 ptos
+
 ## Actividades NO guiadas
 
 Para desarrollar esta práctica se proponen los siguientes ejercicios:
