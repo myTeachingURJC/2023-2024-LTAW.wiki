@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Práctica 3 (ESPECIFICACIONES)](#pr%C3%A1ctica-3-especifiaciones)  
   * [Mejoras](#mejoras)  
+  * [Evaluación](#evaluacion)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
