@@ -39,7 +39,7 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 3: Websockets: Chat
 * [L9: Chat](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L9:-Practica-3_1)  
-* L10: Chat
+* [L10: Chat](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L10:-Practica-3_2)
 
 ### Practica 4: Electron: Home Chat
 
