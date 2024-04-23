@@ -61,6 +61,15 @@ Este es un pantallazo de otro servidor de chat en el que se incluye la URL en un
 
 ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L11/Images/intro-02.png)
 
+### EVALUACION
+* **Puntuación total**: 2 ptos
+  * **Documentacion (wiki)**: 0.5 ptos
+  * **Funcionalidad**: 1 pto
+    * **Interfaz básica**: 0.5 ptos
+    * **Funcionamiento del chat**: 0.5 ptos
+  * **Mejoras**: 0.5 ptos
+
+
 ## Arquitectura
 
 La aplicación está dividida en **dos partes**. Por un lado está el **motor del servidor**, que se ejecutará como el **proceso principal** de Electron (main.js). Y es prácticamente igual que el que has hecho en la práctica 3, con la salvedad de que deberá lanzar una ventana con la GUI.  
