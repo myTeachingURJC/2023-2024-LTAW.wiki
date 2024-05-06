@@ -34,9 +34,9 @@
 * [CLARKE ÁLVAREZ, PABLO](https://github.com/pclarke17)  
 * [GRANDE GARCÍA, ALEJANDRO](https://github.com/AleGran)  
 * [BURGOA ACHÁ, JOHANN RAÚL](https://github.com/jrburgoa)  
+* [ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO](https://github.com/ignardt)  (Erasmus)
 
 ## PENDIENTES
-* ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO (Erasmus)  
 * MARTÍN GRANJA, DIEGO (Erasmus)  
 
 
