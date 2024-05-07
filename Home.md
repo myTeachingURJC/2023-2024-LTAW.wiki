@@ -35,10 +35,7 @@
 * [GRANDE GARCÍA, ALEJANDRO](https://github.com/AleGran)  
 * [BURGOA ACHÁ, JOHANN RAÚL](https://github.com/jrburgoa)  
 * [ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO](https://github.com/ignardt)  (Erasmus)
-
-## PENDIENTES
-* MARTÍN GRANJA, DIEGO (Erasmus)  
-
+* [MARTÍN GRANJA, DIEGO](https://github.com/diiegomartin) (Erasmus)  
 
 **Total estudiantes**: 20
 
